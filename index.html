@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petualangan Pangeran</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header id="status-bar">
+            <div class="status-item">
+                <img src="assets/heart.png" alt="Nyawa" class="icon"> <span id="nyawa">3</span>
+            </div>
+            <div id="chapter-title">Bagian 1: Awal Perjalanan</div>
+        </header>
+
+        <div id="image-container">
+            <img id="scene-image" src="" alt="Scene Visual">
+        </div>
+
+        <div id="text-container">
+            <p id="story-text">Memuat cerita...</p>
+            
+            <div id="quiz-options" class="hidden">
+                </div>
+        </div>
+
+        <div id="controls">
+            <button id="btn-next" onclick="nextScene()">Lanjut &raquo;</button>
+        </div>
+    </div>
+
+    <audio id="audio-click" src="sounds/click.mp3"></audio>
+    <audio id="audio-success" src="sounds/success.mp3"></audio>
+    <audio id="audio-wrong" src="sounds/wrong.mp3"></audio>
+    <audio id="audio-victory" src="sounds/victory.mp3"></audio>
+
+    <script src="js/scenes.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
